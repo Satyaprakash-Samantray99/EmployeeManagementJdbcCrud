@@ -224,4 +224,30 @@ public class MainApp {
         scanner.close();
         context.close();
     }
+    
+    //Query for object vs list handling
+    
+    /*
+     * queryForObject() is used when fetching a single employee object
+     *  
+     *  @Override
+        public Employee findById(int employeeId) {
+          Employee employee = jdbcTemplate.queryForObject(
+          sql,
+          new EmployeeMapper(),
+          employeeId
+        );
+     **/
+    
+    /*
+     *  query() is used when fetching multiple employee records as a List
+     *  
+        @Override
+        public List<Employee> findAll() {
+          List<Employee> employees = jdbcTemplate.query(
+          sql,
+          new EmployeeMapper()
+        );
+        
+     **/
 }
